@@ -1,9 +1,14 @@
 # Digital Marketing Manvarwebpreneur
 
-- Rebranding ID: 68161799b61e49fca4745dbe
-- User ID: 661fcad1727d660a1e30177a
-- App name: Digital Marketing Manvarwebpreneur
-- Product name: Button Sender
+Digital Marketing Manvarwebpreneur by Digital Marketing Manvarwebpreneur.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/karan-manvar/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/karan-manvar/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/karan-manvar/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Digital Marketing Manvarwebpreneur** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/karan-manvar/releases/latest) and reinstall.
